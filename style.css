@@ -1,0 +1,105 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:40px;
+}
+
+.judul{
+    color:white;
+    margin-bottom:25px;
+    letter-spacing:1px;
+}
+
+.form{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    margin-bottom:20px;
+}
+
+input{
+    padding:10px 12px;
+    margin:5px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#4facfe;
+    box-shadow:0 0 5px rgba(79,172,254,0.5);
+}
+
+#search{
+    width:250px;
+    margin-top:10px;
+}
+
+button{
+    margin-top:10px;
+    padding:10px 18px;
+    border:none;
+    border-radius:6px;
+    background:#4facfe;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2d8cf0;
+    transform:translateY(-2px);
+}
+
+table{
+    margin-top:20px;
+    width:80%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+th{
+    background:#4facfe;
+    color:white;
+    padding:12px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+th:hover{
+    background:#2d8cf0;
+}
+
+td{
+    padding:10px;
+    border-bottom:1px solid #eee;
+}
+
+tbody tr{
+    transition:0.2s;
+}
+
+tbody tr:hover{
+    background:#f5f9ff;
+    transform:scale(1.01);
+}
+
+tbody tr:nth-child(even){
+    background:#fafafa;
+}

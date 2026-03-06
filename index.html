@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="judul">Data Mahasiswa</h1>
+    <div class="form">
+        <input type="text" id="nama" placeholder="Nama">
+        <input type="text" id="nim" placeholder="NIM">
+        <input type="text" id="jurusan" placeholder="Jurusan">
+        <input type="text" id="ipk" placeholder="IPK">
+    </div>
+
+    <button id="tambah">Tambah</button>
+
+    <input type="text" id="search" placeholder="Cari berdasarkan Nama/NIM">
+    <table id="tabelMahasiswa">
+        <thead>
+            <tr>
+                <th onclick="sortTable(0)">Nama</th>
+                <th onclick="sortTable(1)">NIM</th>
+                <th onclick="sortTable(2)">Jurusan</th>
+                <th onclick="sortTable(3)">IPK</th>
+            </tr>
+        </thead>
+
+        <tbody id="tbody">
+        </tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>
